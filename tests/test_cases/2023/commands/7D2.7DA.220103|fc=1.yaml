@@ -436,6 +436,19 @@ test_cases:
     7DF02010C
     7EE04410C0000
 - expected_values:
+    BZ4X_ODO_7D2_RAW: 33002
+    BZ4X_ODO_7D2_UNIT: MI
+  response: |-
+    7DA07620103020080EA
+    7DF02010D
+    7EB03410D3C
+    7EE03410D3C
+    7EA03410D3C
+    7DF02010D
+    7EE03410D3C
+    7EA03410D3C
+    7EB03410D3C
+- expected_values:
     BZ4X_ODO_7D2_RAW: 32693
     BZ4X_ODO_7D2_UNIT: MI
   response: |-
