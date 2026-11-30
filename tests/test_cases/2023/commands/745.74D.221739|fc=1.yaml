@@ -10,6 +10,11 @@ test_cases:
     BZ4X_HVBAT_SOC_DISPLAY: 100
   response: 74D0462173964
 - expected_values:
+    BZ4X_HVBAT_SOC_DISPLAY: 24
+  response: |-
+    7DF02010B
+    74D0462173918
+- expected_values:
     BZ4X_HVBAT_SOC_DISPLAY: 39
   response: |-
     7EA03410D00
