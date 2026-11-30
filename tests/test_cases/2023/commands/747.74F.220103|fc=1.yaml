@@ -65,6 +65,12 @@ test_cases:
     7EA0441210000
     74F0762010302007721
 - expected_values:
+    BZ4X_ODO_RAW: 33006
+    BZ4X_ODO_UNIT: MI
+  response: |-
+    7EA0441210000
+    74F07620103020080EE
+- expected_values:
     BZ4X_ODO_RAW: 32033
     BZ4X_ODO_UNIT: MI
   response: |-
