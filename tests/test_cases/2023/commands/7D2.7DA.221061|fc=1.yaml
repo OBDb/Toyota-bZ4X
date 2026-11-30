@@ -116,6 +116,22 @@ test_cases:
     7DF020111
     7EE03411100
 - expected_values:
+    BZ4X_SHIFT: P
+  response: |-
+    7DA056210610001
+    7DF02010D
+    7EE03410D00
+    7EA03410D00
+    7EB03410D00
+    7DF02010C
+    7EE04410C0000
+- expected_values:
+    BZ4X_SHIFT: P
+  response: |-
+    7DA056210610001
+    7DF020111
+    7EE03411100
+- expected_values:
     BZ4X_SHIFT: R
   response: |-
     7DA056210610202
