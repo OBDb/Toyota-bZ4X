@@ -30,3 +30,15 @@ test_cases:
   response: |-
     7DA1009621F9A0E0062
     7DA2100009000000000
+- expected_values:
+    BZ4X_HVBAT_C: 0.5
+    BZ4X_HVBAT_V: 394
+  response: |-
+    7DA1009621F9A0E0062
+    7DA2180000500000000
+- expected_values:
+    BZ4X_HVBAT_C: -1.7
+    BZ4X_HVBAT_V: 394
+  response: |-
+    7DA1009621F9A0E0062
+    7DA2180FFEF00000000
