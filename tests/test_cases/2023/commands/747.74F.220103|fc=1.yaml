@@ -1,6 +1,10 @@
 command_id: 747.74F.220103|fc=1
 test_cases:
 - expected_values:
+    BZ4X_ODO_RAW: 33035
+    BZ4X_ODO_UNIT: MI
+  response: '74F 07 62 01 03 02 00 81 0B '
+- expected_values:
     BZ4X_ODO_RAW: 9108
     BZ4X_ODO_UNIT: MI
   response: 74F0762010302002394
@@ -82,6 +86,12 @@ test_cases:
   response: |-
     7EA0641A60007DDD7
     74F0762010302007D21
+- expected_values:
+    BZ4X_ODO_RAW: 33035
+    BZ4X_ODO_UNIT: MI
+  response: |-
+    7EA1008419A0E005F40
+    74F076201030200810B
 - expected_values:
     BZ4X_ODO_RAW: 32035
     BZ4X_ODO_UNIT: MI
