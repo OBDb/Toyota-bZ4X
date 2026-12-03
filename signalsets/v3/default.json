@@ -210,23 +210,23 @@
   "signals": [
     {"id": "BZ4X_BRAKE_STROKE", "path": "Control", "fmt": { "len": 8, "max": 255, "unit": "millimeters" }, "name": "Brake pedal stroke"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1001"}, "freq": 10, "dbgfilter": { "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1001"}, "freq": 10, "dbgfilter": { "years": [2025], "from": 2027 },
   "signals": [
     {"id": "BZ4X_CABIN_T", "path": "Climate", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1002"}, "freq": 10, "dbgfilter": { "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1002"}, "freq": 10, "dbgfilter": { "years": [2025], "from": 2027 },
   "signals": [
     {"id": "BZ4X_AAT_7C4", "path": "Climate", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "celsius" }, "name": "Ambient temperature, climate"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1036"}, "freq": 10, "dbgfilter": { "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1036"}, "freq": 10, "dbgfilter": { "years": [2025], "from": 2027 },
   "signals": [
     {"id": "BZ4X_HVAC_SET_RAW", "path": "Climate", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Climate set point code"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1086"}, "freq": 10, "dbgfilter": { "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "1086"}, "freq": 10, "dbgfilter": { "years": [2025], "from": 2027 },
   "signals": [
     {"id": "BZ4X_HEATER_RAW", "path": "Climate", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Electric heater power count"}
   ]},
-{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "2801"}, "freq": 10, "dbgfilter": { "from": 2025 },
+{ "hdr": "7C4", "rax": "7CC", "fcm1": true, "cmd": {"22": "2801"}, "freq": 10, "dbgfilter": { "years": [2025], "from": 2027 },
   "signals": [
     {"id": "BZ4X_BLOWER", "path": "Climate", "fmt": { "len": 8, "max": 7, "unit": "scalar" }, "name": "Blower level"}
   ]},
