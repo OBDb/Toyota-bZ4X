@@ -10,6 +10,9 @@ test_cases:
     BZ4X_BRAKE_STROKE: 11
   response: 7B80462104C0B
 - expected_values:
+    BZ4X_BRAKE_STROKE: 12
+  response: 7B80462104C0C
+- expected_values:
     BZ4X_BRAKE_STROKE: 13
   response: 7B80462104C0D
 - expected_values:
