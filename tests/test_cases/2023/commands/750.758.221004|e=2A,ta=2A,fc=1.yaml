@@ -1,6 +1,14 @@
 command_id: 750.758.221004|e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    BZ4X_TT_1: null
+    BZ4X_TT_2: null
+    BZ4X_TT_3: null
+    BZ4X_TT_4: null
+  response: |-
+    7582A10086210040000
+    7582A21000000000000
+- expected_values:
     BZ4X_TT_2: 14
   response: |-
     7582A10086210040036
@@ -21,34 +29,26 @@ test_cases:
     7582A10086210042A2A
     7582A21292B00000000
 - expected_values:
-    BZ4X_TT_1: 4
-    BZ4X_TT_2: 5
-    BZ4X_TT_3: 5
-    BZ4X_TT_4: 6
+    BZ4X_TT_1: 24
+    BZ4X_TT_2: 24
+    BZ4X_TT_3: 22
+    BZ4X_TT_4: 23
   response: |-
-    7582A10086210042C2D
-    7582A212D2E00000000
+    7582A10086210044040
+    7582A213E3F00000000
 - expected_values:
-    BZ4X_TT_1: 4
-    BZ4X_TT_2: 5
-    BZ4X_TT_3: 6
-    BZ4X_TT_4: 6
+    BZ4X_TT_1: 24
+    BZ4X_TT_2: 24
+    BZ4X_TT_3: 23
+    BZ4X_TT_4: 23
   response: |-
-    7582A10086210042C2D
-    7582A212E2E00000000
+    7582A10086210044040
+    7582A213F3F00000000
 - expected_values:
-    BZ4X_TT_1: 19
-    BZ4X_TT_2: 20
-    BZ4X_TT_3: 19
-    BZ4X_TT_4: 19
+    BZ4X_TT_1: 25
+    BZ4X_TT_2: 24
+    BZ4X_TT_3: 23
+    BZ4X_TT_4: 23
   response: |-
-    7582A10086210043B3C
-    7582A213B3B00000000
-- expected_values:
-    BZ4X_TT_1: 20
-    BZ4X_TT_2: 20
-    BZ4X_TT_3: 19
-    BZ4X_TT_4: 19
-  response: |-
-    7582A10086210043C3C
-    7582A213B3B00000000
+    7582A10086210044140
+    7582A213F3F00000000
