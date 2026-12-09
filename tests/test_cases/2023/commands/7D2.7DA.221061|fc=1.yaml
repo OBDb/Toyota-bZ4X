@@ -1145,7 +1145,7 @@ test_cases:
 - expected_values:
     BZ4X_SHIFT: D
   response: |-
-    7EB04413109BE
+    7EB04413102FD
     7DA056210610608
 - expected_values:
     BZ4X_SHIFT: P
@@ -1226,11 +1226,6 @@ test_cases:
     7EE03411100
     7DF02010C
     7EE04410C0000
-- expected_values:
-    BZ4X_SHIFT: D
-  response: |-
-    7EE04411F01ED
-    7DA056210610608
 - expected_values:
     BZ4X_SHIFT: D
   response: |-
