@@ -4,11 +4,11 @@ test_cases:
     BZ4X_BAT_HEATER_T: 9
   response: 74F066218243BA65A
 - expected_values:
-    BZ4X_BAT_HEATER_T: 9
-  response: 74F066218243BA66A
+    BZ4X_BAT_HEATER_T: 12
+  response: 74F066218243E9F09
 - expected_values:
-    BZ4X_BAT_HEATER_T: 9
-  response: 74F066218243BA67A
+    BZ4X_BAT_HEATER_T: 12
+  response: 74F066218243E9FF9
 - expected_values:
-    BZ4X_BAT_HEATER_T: 9
-  response: 74F066218243BA69A
+    BZ4X_BAT_HEATER_T: 20
+  response: 74F06621824468C48

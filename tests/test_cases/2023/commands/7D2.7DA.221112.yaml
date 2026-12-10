@@ -1,32 +1,11 @@
 command_id: 7D2.7DA.221112
 test_cases:
 - expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.37309
-  response: 7DA056211123CA3
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.40361
-  response: 7DA056211123CAD
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.61113
-  response: 7DA056211123CF1
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.61724
-  response: 7DA056211123CF3
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.62029
-  response: 7DA056211123CF4
+    BZ4X_INVERTER_WATER_PMP: 46.68033
+  response: 7DA056211123BC0
 - expected_values:
     BZ4X_INVERTER_WATER_PMP: 47.65081
   response: 7DA056211123CFE
 - expected_values:
     BZ4X_INVERTER_WATER_PMP: 47.68438
   response: 7DA056211123D09
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.70879
-  response: 7DA056211123D11
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.71794
-  response: 7DA056211123D14
-- expected_values:
-    BZ4X_INVERTER_WATER_PMP: 47.94073
-  response: 7DA056211123D5D
