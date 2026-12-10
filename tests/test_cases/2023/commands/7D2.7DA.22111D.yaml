@@ -1,17 +1,8 @@
 command_id: 7D2.7DA.22111D
 test_cases:
 - expected_values:
-    BZ4X_DC_DC_CONV_LOW_SIDE_V: 12.81168
-  response: 7DA0462111DA4
-- expected_values:
-    BZ4X_DC_DC_CONV_LOW_SIDE_V: 12.96792
-  response: 7DA0462111DA6
-- expected_values:
-    BZ4X_DC_DC_CONV_LOW_SIDE_V: 13.59288
-  response: 7DA0462111DAE
-- expected_values:
-    BZ4X_DC_DC_CONV_LOW_SIDE_V: 14.37408
-  response: 7DA0462111DB8
+    BZ4X_DC_DC_CONV_LOW_SIDE_V: 12.73356
+  response: 7DA0462111DA3
 - expected_values:
     BZ4X_DC_DC_CONV_LOW_SIDE_V: 14.4522
   response: 7DA0462111DB9

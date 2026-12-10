@@ -1,8 +1,8 @@
 command_id: 7D2.7DA.22111E
 test_cases:
 - expected_values:
-    BZ4X_DC_DC_CONV_HIGH_SIDE_V: 355.46871
-  response: 7DA0562111E0B60
+    BZ4X_DC_DC_CONV_HIGH_SIDE_V: 352.90524
+  response: 7DA0562111E0B4B
 - expected_values:
     BZ4X_DC_DC_CONV_HIGH_SIDE_V: 365.72262
   response: 7DA0562111E0BB4

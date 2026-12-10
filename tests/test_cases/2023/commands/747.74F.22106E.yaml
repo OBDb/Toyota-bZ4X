@@ -4,6 +4,9 @@ test_cases:
     BZ4X_AC_POWER_CONS_747: -12500
   response: 74F0462106E00
 - expected_values:
+    BZ4X_AC_POWER_CONS_747: -12499.9905
+  response: 74F0462106E13
+- expected_values:
     BZ4X_AC_POWER_CONS_747: -12499.986
   response: 74F0462106E1C
 - expected_values:
@@ -15,3 +18,6 @@ test_cases:
 - expected_values:
     BZ4X_AC_POWER_CONS_747: -12499.972
   response: 74F0462106E38
+- expected_values:
+    BZ4X_AC_POWER_CONS_747: -12499.9675
+  response: 74F0462106E41
