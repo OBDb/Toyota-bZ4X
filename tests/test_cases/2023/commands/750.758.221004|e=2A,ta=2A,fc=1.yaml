@@ -42,17 +42,17 @@ test_cases:
     7582A213F3E00000000
 - expected_values:
     BZ4X_TT_1: 27
-    BZ4X_TT_2: 25
-    BZ4X_TT_3: 26
-    BZ4X_TT_4: 25
-  response: |-
-    7582A10086210044341
-    7582A21424100000000
-- expected_values:
-    BZ4X_TT_1: 27
     BZ4X_TT_2: 26
     BZ4X_TT_3: 26
     BZ4X_TT_4: 26
   response: |-
     7582A10086210044342
     7582A21424200000000
+- expected_values:
+    BZ4X_TT_1: 32
+    BZ4X_TT_2: 22
+    BZ4X_TT_3: 31
+    BZ4X_TT_4: 21
+  response: |-
+    7582A1008621004483E
+    7582A21473D00000000
