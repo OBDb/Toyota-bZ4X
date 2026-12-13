@@ -37,11 +37,11 @@ test_cases:
     7DA1009621F9A0E0058
     7DA2100FF7200000000
 - expected_values:
-    BZ4X_HVBAT_C: -0.2
+    BZ4X_HVBAT_C: -0.6
     BZ4X_HVBAT_V: 352
   response: |-
     7DA1009621F9A0E0058
-    7DA2100FFFE00000000
+    7DA2100FFFA00000000
 - expected_values:
     BZ4X_HVBAT_C: -51.5
     BZ4X_HVBAT_V: 396
