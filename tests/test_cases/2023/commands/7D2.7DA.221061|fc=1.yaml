@@ -1128,6 +1128,11 @@ test_cases:
     7EA21015D0000000000
     7DA056210610608
 - expected_values:
+    BZ4X_SHIFT: D
+  response: |-
+    7EA21FFEB0000000000
+    7DA056210610608
+- expected_values:
     BZ4X_SHIFT: P
   response: |-
     7EB03410D00
