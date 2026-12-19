@@ -1,0 +1,37 @@
+command_id: 747.74F.221F9A
+test_cases:
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 11.2
+  response: |-
+    74F1009621F9A060060
+    74F21C0007000000000
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 5.5
+  response: |-
+    74F1009621F9A060061
+    74F2100003700000000
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 5.9
+  response: |-
+    74F1009621F9A060061
+    74F2100003B00000000
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 6.4
+  response: |-
+    74F1009621F9A060061
+    74F2100004000000000
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 6.8
+  response: |-
+    74F1009621F9A060061
+    74F2100004400000000
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 7.2
+  response: |-
+    74F1009621F9A060061
+    74F2100004800000000
+- expected_values:
+    BZ4X_HYBRID_BAT_CURRENT: 8.1
+  response: |-
+    74F1009621F9A060061
+    74F2100005100000000
