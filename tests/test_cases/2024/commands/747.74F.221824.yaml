@@ -2,10 +2,13 @@ command_id: 747.74F.221824
 test_cases:
 - expected_values:
     BZ4X_BAT_HEATER_T: 14
-  response: 74F06621824409929
+  response: 74F066218244098E9
 - expected_values:
     BZ4X_BAT_HEATER_T: 14
   response: 74F066218244099F9
 - expected_values:
     BZ4X_BAT_HEATER_T: 14
-  response: 74F06621824409A19
+  response: 74F06621824409A09
+- expected_values:
+    BZ4X_BAT_HEATER_T: 16
+  response: 74F06621824429489

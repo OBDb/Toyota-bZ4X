@@ -19,14 +19,29 @@ test_cases:
     BZ4X_KEY_CYCLE: 4973
   response: |-
     7DA100A620102136D00
-    7DA210F61EB01000000
-- expected_values:
-    BZ4X_KEY_CYCLE: 4973
-  response: |-
-    7DA100A620102136D00
     7DA210FD93701000000
 - expected_values:
     BZ4X_KEY_CYCLE: 4973
   response: |-
     7DA100A620102136D00
     7DA21104ED901000000
+- expected_values:
+    BZ4X_KEY_CYCLE: 4976
+  response: |-
+    7DA100A620102137000
+    7DA21007AB001000000
+- expected_values:
+    BZ4X_KEY_CYCLE: 4976
+  response: |-
+    7DA100A620102137000
+    7DA211024ED01000000
+- expected_values:
+    BZ4X_KEY_CYCLE: 4976
+  response: |-
+    7DA100A620102137000
+    7DA2111101001000000
+- expected_values:
+    BZ4X_KEY_CYCLE: 4976
+  response: |-
+    7DA100A620102137000
+    7DA2111FFAE01000000

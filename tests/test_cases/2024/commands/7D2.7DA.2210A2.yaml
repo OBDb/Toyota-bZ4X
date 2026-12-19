@@ -1,20 +1,50 @@
 command_id: 7D2.7DA.2210A2
 test_cases:
 - expected_values:
+    BZ4X_RM_TQ: 0
+    BZ4X_RM_TQ_REQ: 0
+  response: |-
+    7DA100C6210A2800080
+    7DA2100020080000400
+- expected_values:
     BZ4X_RM_TQ: -0.125
     BZ4X_RM_TQ_REQ: 0
   response: |-
     7DA100C6210A2800080
     7DA21000C007FFF0000
 - expected_values:
-    BZ4X_RM_TQ: 0
-    BZ4X_RM_TQ_REQ: 0
+    BZ4X_RM_TQ: -36.875
+    BZ4X_RM_TQ_REQ: 1861
   response: |-
-    7DA100C6210A2800080
-    7DA21000C0080000000
+    7DA100C6210A287457E
+    7DA21D202007ED90400
 - expected_values:
-    BZ4X_RM_TQ: 0.125
-    BZ4X_RM_TQ_REQ: 0
+    BZ4X_RM_TQ: 18.625
+    BZ4X_RM_TQ_REQ: 3701
   response: |-
-    7DA100C6210A2800080
-    7DA21000C0080010000
+    7DA100C6210A28E7580
+    7DA21920A0380950400
+- expected_values:
+    BZ4X_RM_TQ: 5.75
+    BZ4X_RM_TQ_REQ: 6605
+  response: |-
+    7DA100C6210A299CD80
+    7DA212F0A03802E0400
+- expected_values:
+    BZ4X_RM_TQ: -0.5
+    BZ4X_RM_TQ_REQ: 6878
+  response: |-
+    7DA100C6210A29ADE7F
+    7DA21F30A037FFC0400
+- expected_values:
+    BZ4X_RM_TQ: 3.125
+    BZ4X_RM_TQ_REQ: 12026
+  response: |-
+    7DA100C6210A2AEFA80
+    7DA21180A0180190400
+- expected_values:
+    BZ4X_RM_TQ: 9.5
+    BZ4X_RM_TQ_REQ: 12400
+  response: |-
+    7DA100C6210A2B07080
+    7DA214D0A02804C0400
