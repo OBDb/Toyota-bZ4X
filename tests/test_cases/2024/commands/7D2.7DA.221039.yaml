@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.221039
+test_cases:
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.525
+  response: 7DA0762103923F71093
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.524
+  response: 7DA0762103923F71094
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.503
+  response: 7DA0762103923F710A9
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.503
+  response: 7DA07621039241210A9
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.524
+  response: 7DA0762103924301094
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.46
+  response: 7DA07621039247A10D4

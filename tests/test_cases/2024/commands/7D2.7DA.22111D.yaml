@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.22111D
+test_cases:
+- expected_values:
+    BZ4X_DC_DC_CONV_LOW_SIDE_V: 13.43664
+  response: 7DA0462111DAC
+- expected_values:
+    BZ4X_DC_DC_CONV_LOW_SIDE_V: 13.51476
+  response: 7DA0462111DAD

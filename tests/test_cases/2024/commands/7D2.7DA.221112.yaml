@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221112
+test_cases:
+- expected_values:
+    BZ4X_INVERTER_WATER_PMP: 47.37614
+  response: 7DA056211123CA4
+- expected_values:
+    BZ4X_INVERTER_WATER_PMP: 47.6447
+  response: 7DA056211123CFC
+- expected_values:
+    BZ4X_INVERTER_WATER_PMP: 47.87969
+  response: 7DA056211123D49
