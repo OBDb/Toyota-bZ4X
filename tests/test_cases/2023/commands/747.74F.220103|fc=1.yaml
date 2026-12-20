@@ -17,9 +17,9 @@ test_cases:
     BZ4X_ODO_UNIT: MI
   response: 74F07620103020077FF
 - expected_values:
-    BZ4X_ODO_RAW: 33280
+    BZ4X_ODO_RAW: 33536
     BZ4X_ODO_UNIT: MI
-  response: 74F0762010302008200
+  response: 74F0762010302008300
 - expected_values:
     BZ4X_ODO_RAW: 69697
     BZ4X_ODO_UNIT: MI
