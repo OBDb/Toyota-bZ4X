@@ -2437,8 +2437,8 @@ test_cases:
     7DF020111
     7EE03411100
 - expected_values:
-    BZ4X_VSS: 132
-  response: 7DA04621F0D84
+    BZ4X_VSS: 134
+  response: 7DA04621F0D86
 - expected_values:
     BZ4X_VSS: 0
   response: |-
