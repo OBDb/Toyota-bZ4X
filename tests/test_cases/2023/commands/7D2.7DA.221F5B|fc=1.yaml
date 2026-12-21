@@ -1,8 +1,8 @@
 command_id: 7D2.7DA.221F5B|fc=1
 test_cases:
 - expected_values:
-    BZ4X_HVBAT_SOC: 49.41176
-  response: 7DA04621F5B7E
+    BZ4X_HVBAT_SOC: 47.45098
+  response: 7DA04621F5B79
 - expected_values:
     BZ4X_HVBAT_SOC: 78.43137
   response: 7DA04621F5BC8
