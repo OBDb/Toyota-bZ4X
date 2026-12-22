@@ -10,5 +10,5 @@ test_cases:
     BZ4X_12V_V: 12.90618
   response: 7DA056215EE2900
 - expected_values:
-    BZ4X_12V_V: 14.1641
-  response: 7DA056215EE2D10
+    BZ4X_12V_V: 14.47858
+  response: 7DA056215EE2E06
