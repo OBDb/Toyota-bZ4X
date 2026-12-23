@@ -20,6 +20,12 @@ test_cases:
     7582A10086210040030
     7582A21003000000000
 - expected_values:
+    BZ4X_TT_1: 9
+    BZ4X_TT_2: 9
+  response: |-
+    7582A10086210043131
+    7582A21000000000000
+- expected_values:
     BZ4X_TT_1: 24
     BZ4X_TT_2: 20
     BZ4X_TT_3: 23
