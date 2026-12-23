@@ -75,6 +75,11 @@ test_cases:
     7EA2100010000000000
     74D046217393E
 - expected_values:
+    BZ4X_HVBAT_SOC_DISPLAY: 79
+  response: |-
+    7EA2100220000000000
+    74D046217394F
+- expected_values:
     BZ4X_HVBAT_SOC_DISPLAY: 64
   response: |-
     7EA2100260000000000
@@ -94,11 +99,6 @@ test_cases:
   response: |-
     7EB1008419A06005AC0
     74D0462173936
-- expected_values:
-    BZ4X_HVBAT_SOC_DISPLAY: 47
-  response: |-
-    7EB2101E50000000000
-    74D046217392F
 - expected_values:
     BZ4X_HVBAT_SOC_DISPLAY: 55
   response: |-
