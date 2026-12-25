@@ -6,3 +6,15 @@ test_cases:
 - expected_values:
     BZ4X_12V_T: 14.4
   response: 7DA056215F80220
+- expected_values:
+    BZ4X_12V_T: 16.2
+  response: 7DA056215F80232
+- expected_values:
+    BZ4X_12V_T: 16.3
+  response: 7DA056215F80233
+- expected_values:
+    BZ4X_12V_T: 16.5
+  response: 7DA056215F80235
+- expected_values:
+    BZ4X_12V_T: 16.6
+  response: 7DA056215F80236

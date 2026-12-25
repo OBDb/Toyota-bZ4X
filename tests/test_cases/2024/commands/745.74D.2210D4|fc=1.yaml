@@ -1,8 +1,11 @@
 command_id: 745.74D.2210D4|fc=1
 test_cases:
 - expected_values:
-    BZ4X_CHG_P: -37
-  response: 74D056210D4718C
+    BZ4X_CHG_P: -51.48
+  response: 74D056210D46BE4
+- expected_values:
+    BZ4X_CHG_P: -2.53
+  response: 74D056210D47F03
 - expected_values:
     BZ4X_CHG_P: 10.18
   response: 74D056210D483FA

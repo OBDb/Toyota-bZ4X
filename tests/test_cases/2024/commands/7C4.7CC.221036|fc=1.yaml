@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BZ4X_HVAC_SET_RAW: 19
   response: 7CC0462103613
+- expected_values:
+    BZ4X_HVAC_SET_RAW: 44
+  response: 7CC046210362C

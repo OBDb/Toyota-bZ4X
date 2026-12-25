@@ -4,5 +4,5 @@ test_cases:
     BZ4X_DC_DC_CONV_OUTPUT: 22.65625
   response: 7DA0462111C1D
 - expected_values:
-    BZ4X_DC_DC_CONV_OUTPUT: 35.15625
-  response: 7DA0462111C2D
+    BZ4X_DC_DC_CONV_OUTPUT: 35.9375
+  response: 7DA0462111C2E
