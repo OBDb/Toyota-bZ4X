@@ -42,3 +42,9 @@ test_cases:
   response: |-
     7DA100C6210A1A37F80
     7DA218D0A0380940400
+- expected_values:
+    BZ4X_RPM: 10878
+    BZ4X_TQ: 15
+  response: |-
+    7DA100C6210A1AA7E80
+    7DA216A0A0280780400

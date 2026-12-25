@@ -32,3 +32,11 @@ test_cases:
     BZ4X_ODO_7D2_RAW: 24731
     BZ4X_ODO_7D2_UNIT: MI
   response: 7DA076201030200609B
+- expected_values:
+    BZ4X_ODO_7D2_RAW: 24904
+    BZ4X_ODO_7D2_UNIT: MI
+  response: 7DA0762010302006148
+- expected_values:
+    BZ4X_ODO_7D2_RAW: 24905
+    BZ4X_ODO_7D2_UNIT: MI
+  response: 7DA0762010302006149

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     BZ4X_BLOWER: 0
   response: 7CC0462280100
+- expected_values:
+    BZ4X_BLOWER: 7
+  response: 7CC046228010C

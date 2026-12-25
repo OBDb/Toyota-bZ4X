@@ -7,11 +7,11 @@ test_cases:
     BZ4X_FRONT_REAR_MOTOR_TQ: -28.437
   response: 7DA0762103924FE10EB
 - expected_values:
-    BZ4X_FRONT_REAR_MOTOR_TQ: -28.415
-  response: 7DA0762103924FE1101
-- expected_values:
     BZ4X_FRONT_REAR_MOTOR_TQ: -28.416
   response: 7DA0762103925481100
 - expected_values:
     BZ4X_FRONT_REAR_MOTOR_TQ: -28.3
   response: 7DA07621039260B1174
+- expected_values:
+    BZ4X_FRONT_REAR_MOTOR_TQ: -28.154
+  response: 7DA07621039274B1206
