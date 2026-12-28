@@ -7,17 +7,11 @@ test_cases:
     7DA1009621F9A0E0052
     7DA2100143200000000
 - expected_values:
-    BZ4X_HVBAT_C: 152.1
-    BZ4X_HVBAT_V: 336
+    BZ4X_HVBAT_C: 219.9
+    BZ4X_HVBAT_V: 335
   response: |-
-    7DA1009621F9A0E0054
-    7DA210005F100000000
-- expected_values:
-    BZ4X_HVBAT_C: 113.7
-    BZ4X_HVBAT_V: 339
-  response: |-
-    7DA1009621F9A0E0054
-    7DA21C0047100000000
+    7DA1009621F9A0E0053
+    7DA21C0089700000000
 - expected_values:
     BZ4X_HVBAT_C: 115.2
     BZ4X_HVBAT_V: 340
@@ -105,6 +99,13 @@ test_cases:
     7DA1009621F9A0E005C
     7DA21C0000900000000
 - expected_values:
+    BZ4X_HVBAT_C: -6.8
+    BZ4X_HVBAT_V: 346
+  response: |-
+    7EA0441310670
+    7DA1009621F9A0E0056
+    7DA2180FFBC00000000
+- expected_values:
     BZ4X_HVBAT_C: 2.3
     BZ4X_HVBAT_V: 388
   response: |-
@@ -188,13 +189,6 @@ test_cases:
     7EE04410C0000
     7DA1009621F9A0E0054
     7DA21C0086400000000
-- expected_values:
-    BZ4X_HVBAT_C: -10.1
-    BZ4X_HVBAT_V: 354
-  response: |-
-    7EE04410C0000
-    7DA1009621F9A0E0058
-    7DA2180FF9B00000000
 - expected_values:
     BZ4X_HVBAT_C: 1.2
     BZ4X_HVBAT_V: 386
