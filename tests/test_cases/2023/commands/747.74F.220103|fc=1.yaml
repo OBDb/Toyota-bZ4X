@@ -192,3 +192,9 @@ test_cases:
   response: |-
     7EE2100050000000000
     74F0762010302008147
+- expected_values:
+    BZ4X_ODO_RAW: 33810
+    BZ4X_ODO_UNIT: MI
+  response: |-
+    7EE21FE0C0000000000
+    74F0762010302008412
